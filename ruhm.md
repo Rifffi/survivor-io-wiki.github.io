@@ -15,7 +15,7 @@
 | Swoop109393538 | | 48 |
 | Looooooo | 1 | 44 |
 | BlackSunX | 1 | 38 |
-| BigMacxxl | | 49 |
+| BigMacxxl | 1 | 0 |
 | Myxin | 1 | 42 |
 | vi3nnac4lling | | 43 |
 | broessi | | 42 |
@@ -25,7 +25,6 @@
 | B1tBunny | 1 | 14 |
 | chris40k | 1 | 11 |
 | Duram7975 | | 30 |
-| Kastraveca | | 49 |
 | KimJongGoon | 1 | 32 |
 | luan81 | | 49 |
 | Patoo95 | 1 | 32 |
