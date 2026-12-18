@@ -5,14 +5,14 @@
 | aNAPher | | 52 |
 | mitch1337 | | 55 |
 | Copperhead78 | | 49 |
-| Mieli | 1 | 55 |
+| Mieli | 2 | 0 |
 | Walkingrick | 1 | 43 |
 | Keekoo31 | 1 | 49 |
-| Tetsujin | 1 | 55 |
+| Tetsujin | 2 | 0 |
 | steakcake | 1 | 40 |
 | Fler7 | 1 | 39 |
 | Bobbälä | 1 | 40 |
-| Swoop109393538 | | 48 |
+| Swoop109393538 | 1 | 0 |
 | Looooooo | 1 | 44 |
 | BlackSunX | 1 | 38 |
 | BigMacxxl | 1 | 0 |
