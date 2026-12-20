@@ -186,7 +186,7 @@ Um chaos fusion für SS items freischalten zu können benötigt ihr drei gelbe S
 Ein SS Item benötigt dafür 8 gelbe Sterne. Zusätzlich wird auch ein Transmute Kern benötigt. Dieser kann im universeller Tausch durch einen Relikt Kern und Diamanten eingetauscht werden oder durch Events erspielt werden. Sofern ihr grundlegend genügend Relikt Kerne habt aktiviert es.
 
 ## universeller Tausch
-Unter Meine Tasche findet ihr den Reiter: universeller Tausch. Dort könnt ihr schlechtere Items in bessere Aufwerten. Wichtig denkt daran von dem schlechteren Items euch noch einen kleinen Puffer zu halten. Unter anderem können die violetten Scherben in jedes Sammelobjekt getauscht werden.
+Auf der Hauptseite findet ihr hinter dem Recycling den universeller Tausch. Dort könnt ihr schlechtere Items in bessere Aufwerten. Wichtig denkt daran von dem schlechteren Items euch noch einen kleinen Puffer zu halten. Unter anderem können die violetten Scherben in jedes Sammelobjekt getauscht werden.
 
 Zu empfehlen Geld in Tierkekse jeder Woche zu erwerben. Gelbe Tropfen in S-Scherben sofern genug übrig. Cubes in 10 S - Kisten hier auch sofern ihr genug übrig habt.
 
@@ -420,8 +420,11 @@ Durch die lila Sammelobjekt Scherben könnt ihr zusätzliche Boni freischalten. 
 
 Des weiteren gibt es fortgeschrittene Sammlerherzen. Dies könnt ihr durch Events oder durch den universellen Tausch erlangen. Erst solltet ihr aber die benutzerdefiniert Sammlungs-Set alle Slot freischalten bevor ihr die lila Sammlerherzen eintauscht. Indem benutzerdefinierten Sammlungs-Sets könnt ihr dann nacheinander die fortgeschrittenen Sammlerherzen nutzen um weitere Boni freizuschalten.
 
+## Überragende Sammelobjekte
+Hiermit könnt ihr weitere Boni für die SS-Equipment freischalten. Dafür benötigt ihr 18 rote Sammelobjekte. Ihr Schaltet beide frei dann konzentriert ihr euch auf die Lanze. Desweiteren bringen diese Boni mehr wenn ihr auch die SS-Equipment vielen Kernen ausgestattet habt.
+
 # Echo des Endes
-Wichtig das jeden Tag zu spielen. Ihr benötigt die gelben Tropfen um euren Char upzugraden. Hier könnt ihr starten und sofort wieder beenden bekommt aber nicht alle Belohnungen wie die tech. Teile.
+Wichtig das jeden Tag zu spielen. Ihr benötigt die gelben Tropfen um euren Char upzugraden. Hier könnt ihr starten und sofort wieder beenden bekommt aber nicht alle Belohnungen wie die tech. Teile. Es reicht wenn ihr einmal pro Season in die Legend 1 Stufe kommt um den Erwachsenkern zu erhalten. Dafür müsst ihr zwischendurch nicht ganz am Anfang einmal richtig spielen.
 
 ## Tipps für viel Schaden
 In folgender Reihenfolge Waffen und Fertigkeiten auswählen, wenn sie kommen ohne Zwillingsteile:
